@@ -1,40 +1,54 @@
-/******************************************************************************
- * Copyright (C) 2017 by Alex Fosdick - University of Colorado
+ * @param length Unsigned integer representing the size of the array.
  *
- * Redistribution, modification or use of this software in source or binary
- * forms is permitted as long as the files maintain this copyright. Users are 
- * permitted to modify this and use it to learn about the field of embedded
- * software. Alex Fosdick and the University of Colorado are not liable for any
- * misuse of this material. 
- *
- *****************************************************************************/
-/**
- * @file <Add File Name> 
- * @brief <Add Brief Description Here >
- *
- * <Add Extended Description Here>
- *
- * @author <Add FirsName LastName>
- * @date <Add date >
- *
+ * @return The mean value of the array as an unsigned char.
  */
-#ifndef __STATS_H__
-#define __STATS_H__
+unsigned char find_mean(unsigned char *data, unsigned int length);
 
-/* Add Your Declarations and Function Comments here */ 
 
 /**
- * @brief <Add Brief Description of Function Here>
+ * @brief Finds the maximum value in the data array.
  *
- * <Add Extended Description Here>
+ * This function iterates through the array and compares
+ * all elements to determine the largest value present.
  *
- * @param <Add InputName> <add description here>
- * @param <Add InputName> <add description here>
- * @param <Add InputName> <add description here>
- * @param <Add InputName> <add description here>
+ * @param data Pointer to an unsigned char array containing the data.
+ * @param length Unsigned integer representing the size of the array.
  *
- * @return <Add Return Informaiton here>
+ * @return The maximum value found in the array.
  */
+unsigned char find_maximum(unsigned char *data, unsigned int length);
+
+
+/**
+ * @brief Finds the minimum value in the data array.
+ *
+ * This function iterates through the array and compares
+ * all elements to determine the smallest value present.
+ *
+ * @param data Pointer to an unsigned char array containing the data.
+ * @param length Unsigned integer representing the size of the array.
+ *
+ * @return The minimum value found in the array.
+ */
+unsigned char find_minimum(unsigned char *data, unsigned int length);
+
+
+/**
+ * @brief Sorts the array from largest to smallest.
+ *
+ * This function sorts the elements of the array in descending
+ * order. After sorting, the first element contains the largest
+ * value and the last element contains the smallest value.
+ *
+ * @param data Pointer to an unsigned char array containing the data.
+ * @param length Unsigned integer representing the size of the array.
+ *
+ * @return None
+ */
+void sort_array(unsigned char *data, unsigned int length);
 
 
 #endif /* __STATS_H__ */
+
+
+

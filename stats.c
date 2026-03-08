@@ -9,23 +9,47 @@
  *
  *****************************************************************************/
 /**
- * @file <Add File Name> 
- * @brief <Add Brief Description Here >
+ * @file <stats.c> 
+ * @brief <Implementation of task of course Systems Embedded >
  *
- * <Add Extended Description Here>
+ * <Functions to Implement:
+ 
+ *print_statistics() – A function that prints the statistics of an array, including the minimum,  maximum, mean, and median values.
+
+ *print_array() – Given an array of data and its length, prints the array to the screen.
+ 
+ *find_median() – Given an array of data and its length, returns the median value.
+
+ *find_mean() – Given an array of data and its length, returns the mean (average) value.
+
+ *find_maximum() – Given an array of data and its length, returns the maximum value.
+
+ *find_minimum() – Given an array of data and its length, returns the minimum value.
+
+ *sort_array() – Given an array of data and its length, sorts the array from largest to smallest.
  *
- * @author <Add FirsName LastName>
- * @date <Add date >
+ * @author <Luis Ugarte>
+ * @date <2026-3-7>
  *
  */
-
 
 
 #include <stdio.h>
 #include "stats.h"
 
+//Functions for implement
+
+void print_statistics(unsigned char *data, unsigned int length);
+void print_array(unsigned char *data, unsigned int length);
+unsigned char find_median(unsigned char *data, unsigned int length);
+unsigned char find_mean(unsigned char *data, unsigned int length);
+unsigned char find_maximum(unsigned char *data, unsigned int length);
+unsigned char find_minimum(unsigned char *data, unsigned int length);
+void sort_array(unsigned char *data, unsigned int length);
+
+
 /* Size of the Data Set */
-#define SIZE (40)
+#define SIZE 40
 
 void main() {
 
@@ -36,8 +60,9 @@ void main() {
                                 7,  87, 250, 230,  99,   3, 100,  90};
 
   /* Other Variable Declarations Go Here */
+  
   /* Statistics and Printing Functions Go Here */
-
+   
 }
 
-/* Add other Implementation File Code Here */
+//In this place will be the code of functions
